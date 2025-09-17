@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Products</title>
+  <link rel="stylesheet" href="bscs25105_style.css">
+</head>
+<body
+  class="product page">
+
+  <header>
+    <h1>✨ Embellish ✨</h1>
+    <nav>
+      <a href="bscs25105_home.html">HOME</a> |
+      <a href="bscs25105_products.html">PRODUCTS</a> |
+      <a href="bscs25105_contact.html">ABOUT US</a>
+    </nav>
+  </header>
+
+  <h2>Our Products</h2>
+  <div class="product-card">
+    <img src="bscs25105_image2.jpg" alt="Gold Minimal Necklace" width="200">
+    <h3>Gold Minimal Necklace</h3>
+    <p>Price: Rs. 2,499</p>
+    <p>Description: A delicate gold-plated chain with a slim pendant. Lightweight and hypoallergenic for everyday wear.</p>
+    <p>stock= <span id="stock1">0</span>  </p>
+     <button onclick="checkStock('stock1','button1')" id="button1" class="check_avail">Add to Cart</button>
+  </div>
+
+  <div class="product-card">
+    <img src="bscs25105_image3.jpg" alt="Pearl Drop Earrings" width="200">
+    <h3>Pearl Drop Earrings</h3>
+    <p>Price: Rs. 1,799</p>
+    <p>Description: Classic pearl drop earrings with a modern twist. Elegant for both formal and casual outfits.</p>
+    <p>stock= <span id="stock2">78</span>  </p>
+    <button onclick="checkStock('stock2','button2')" id="button2" class="check_avail">Add to Cart</button>
+  </div>
+
+  <div class="product-card">
+    <img src="bscs25105_image7.jpg" alt="Elegant Watch" width="200">
+    <h3>Elegant Watch</h3>
+    <p>Price: Rs. 4,999</p>
+    <p>Description: Timeless design with a soft strap and minimalist dial. Water resistant for daily use.</p>
+    <p>stock= <span id="stock3">87</span>  </p>
+    <button onclick="checkStock('stock3','button3')" id="button3" class="check_avail">Add to Cart</button>
+
+  </div>
+
+  <div class="product-card">
+    <img src="bscs25105_image5.jpg" alt="Rings Set" width="200">
+    <h3>Stackable Rings Set</h3>
+    <p>Price: Rs. 1,299</p>
+    <p>Description: Set of three thin rings in mixed finishes. Wear them together or separately to match your mood.</p>
+    <p>stock= <span id="stock4">0</span>  </p>
+    <button onclick="checkStock('stock4','button4')" id="button4" class="check_avail">Add to Cart</button>
+  </div>
+
+  <div class="product-card">
+    <img src="bscs25105_image6.jpg" alt="Graceful bracelets." width="200">
+    <h3>bracelets</h3>
+    <p>Price: Rs. 1,999</p>
+    <p>Availability: In Stock</p>
+    <p>Description: Lightweight sleek and stylish bracelets.Pair it with any outfit for an elegeant touch.</p>
+    <p>stock= <span id="stock5">45</span> </p>
+    <button onclick="checkStock('stock5','button5')"
+     id="button5"
+    class="check_avail">
+      Add to Cart
+    </button>
+  </div>
+
+ <script src="bscs25105_script.js"></script>
+
+</body>
+</html>
